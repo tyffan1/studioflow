@@ -1,0 +1,8 @@
+{
+  "name": "StudioFlow",
+  "description": "Система онлайн-запису та управління клієнтами для студій послуг",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
