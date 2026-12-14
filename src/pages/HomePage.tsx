@@ -81,7 +81,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </div>
               ) : (
                 <img
-                  src="/src/assets/images/hero_studio_interior_1797237597387.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/hero_studio_interior_1797237597387.jpg`}
                   alt="Інтерʼєр студії StudioFlow: стійка з травертину та зона очікування"
                   referrerPolicy="no-referrer"
                   onError={() => setHeroImageFailed(true)}

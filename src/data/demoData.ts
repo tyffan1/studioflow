@@ -68,6 +68,11 @@ export const DEMO_SERVICES: Service[] = [
   },
 ];
 
+const BASE_URL =
+  (typeof import.meta !== 'undefined' &&
+    (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL) ||
+  '/';
+
 export const DEMO_SPECIALISTS: Specialist[] = [
   {
     id: 'spec-anna',
@@ -75,7 +80,7 @@ export const DEMO_SPECIALISTS: Specialist[] = [
     role: 'Арт-директорка і стилістка',
     experienceYears: 9,
     bio: 'Спеціалізується на точних формах, мʼяких переходах і догляді за текстурою волосся без складного щоденного укладання.',
-    avatarUrl: '/src/assets/images/specialist_anna_1797237598905.jpg',
+    avatarUrl: `${BASE_URL}src/assets/images/specialist_anna_1797237598905.jpg`,
     serviceIds: ['srv-haircut', 'srv-scalp-ritual'],
     available: true,
     workStart: '10:00',
@@ -87,7 +92,7 @@ export const DEMO_SPECIALISTS: Specialist[] = [
     role: 'Старший барбер',
     experienceYears: 7,
     bio: 'Працює з класичними та сучасними чоловічими силуетами, володіє технікою небезпечного гоління й скульптурного оформлення бороди.',
-    avatarUrl: '/src/assets/images/specialist_dmitry_1797237597899.jpg',
+    avatarUrl: `${BASE_URL}src/assets/images/specialist_dmitry_1797237597899.jpg`,
     serviceIds: ['srv-haircut', 'srv-beard', 'srv-complex'],
     available: true,
     workStart: '10:00',
@@ -99,7 +104,7 @@ export const DEMO_SPECIALISTS: Specialist[] = [
     role: 'Спеціалістка спа-терапії',
     experienceYears: 6,
     bio: 'Практикує холістичні та лімфодренажні методики, поєднуючи мʼяку мануальну роботу з ароматерапією.',
-    avatarUrl: '/src/assets/images/specialist_elena_1797237598033.jpg',
+    avatarUrl: `${BASE_URL}src/assets/images/specialist_elena_1797237598033.jpg`,
     serviceIds: ['srv-relax-spa', 'srv-deep-massage', 'srv-scalp-ritual'],
     available: true,
     workStart: '10:00',
@@ -111,7 +116,7 @@ export const DEMO_SPECIALISTS: Specialist[] = [
     role: 'Реабілітолог і масажист',
     experienceYears: 8,
     bio: 'Фокусується на міофасціальному релізі, відновленні рухливості плечового поясу та знятті хронічної напруги.',
-    avatarUrl: '/src/assets/images/specialist_maxim_1797237600097.jpg',
+    avatarUrl: `${BASE_URL}src/assets/images/specialist_maxim_1797237600097.jpg`,
     serviceIds: ['srv-deep-massage', 'srv-relax-spa'],
     available: true,
     workStart: '11:00',
